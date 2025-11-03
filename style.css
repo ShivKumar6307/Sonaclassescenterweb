@@ -1,0 +1,30 @@
+body {
+  font-family: "Noto Sans Devanagari", sans-serif;
+  background: #f2f4f7;
+  text-align: center;
+  padding: 20px;
+}
+h2 { color: #004aad; margin-bottom:10px; }
+input, button {
+  margin: 6px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 80%;
+  max-width: 320px;
+}
+button {
+  background: #0078ff;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+}
+button:hover { background: #0059b3; }
+#records div {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px #aaa;
+  max-width: 400px;
+}

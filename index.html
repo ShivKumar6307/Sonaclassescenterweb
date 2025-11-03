@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sona Classes Center</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+  <script src="firebase-config.js"></script>
+</head>
+
+<body>
+  <div id="loginSection">
+    <h2>Admin Login</h2>
+    <input type="password" id="adminPass" placeholder="पासवर्ड डालें" />
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div id="mainSection" style="display:none;">
+    <h2>📚 Sona Classes Fee Entry</h2>
+
+    <label>छात्र का नाम:</label>
+    <input id="sName" /><br>
+
+    <label>कक्षा:</label>
+    <input id="sClass" /><br>
+
+    <label>विषय:</label>
+    <input id="sSubject" /><br>
+
+    <label>माह:</label>
+    <input id="sMonth" /><br>
+
+    <label>मोबाइल:</label>
+    <input id="sMobile" /><br>
+
+    <label>कुल फीस:</label>
+    <input id="totalFee" type="number" /><br>
+
+    <label>भरी गई फीस:</label>
+    <input id="paidFee" type="number" /><br>
+
+    <label>अंतिम तिथि:</label>
+    <input id="dueDate" type="date" /><br><br>
+
+    <!-- Logo Upload -->
+    <label>कोचिंग Logo अपलोड करें:</label><br>
+    <input type="file" id="logoInput" accept="image/*" onchange="previewLogo()" />
+    <img id="logoPreview" src="https://i.ibb.co/0V7dG7s/book-logo.png"
+         style="width:70px;height:70px;border-radius:50%;margin-top:10px;object-fit:cover;"><br><br>
+
+    <!-- Signature Upload -->
+    <label>Authorized Signature अपलोड करें:</label><br>
+    <input type="file" id="signInput" accept="image/*" onchange="previewSign()" />
+    <img id="signPreview" src="" 
+         style="width:120px;height:50px;margin-top:10px;object-fit:contain;display:none;">
+    <hr>
+
+    <button onclick="saveData()">💾 डेटा सेव करें</button>
+    <button onclick="downloadReceipt()">📥 रसीद JPG बनाएं</button>
+    <button onclick="viewRecords()">📜 रिकॉर्ड देखें</button>
+  </div>
+
+  <div id="recordsSection" style="display:none;">
+    <h2>सभी रिकॉर्ड</h2>
+    <div id="records"></div>
+    <button onclick="backToForm()">⬅️ वापस जाएं</button>
+  </div>
+
+  <!-- html2canvas CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
